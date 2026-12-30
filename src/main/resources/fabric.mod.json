@@ -1,0 +1,20 @@
+
+{
+  "schemaVersion": 1,
+  "id": "panduperformance",
+  "version": "${version}",
+  "name": "Pandu Performance",
+  "description": "FPS optimization mod for Minecraft Java 1.21.11",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.pandu.performance.PanduPerformance"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
